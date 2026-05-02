@@ -1,0 +1,17 @@
+body {
+    background-color: #E6F4EA;
+    font-family: 'Inter', sans-serif;
+}
+
+.card {
+    color: #2F3E46;
+    background-color: #FFFFFF;
+}
+
+ul {
+    list-style: none;
+}
+h1 {
+    text-align: center;
+}
+
